@@ -27,8 +27,7 @@ Full results and discussion: [report](report/INFO-H600_Drivers_and_Zones_report.
 ## How to run
 ```bash
 git lfs install
-git clone https://github.com/<your-username>/info-h600-drivers-zones.git
-cd info-h600-drivers-zones
+git clone https://github.com/nassimData640/INFO-H600-Drivers-and-Zones-report
 pip install -r requirements.txt
 jupyter notebook notebooks/final_project.ipynb
 ```
